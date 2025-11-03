@@ -8,11 +8,15 @@ I'm a software developer with a keen interest in building impactful projects. I 
 
 ## Skills & Technologies
 
- Programming Languages : Java, Python
- Web Development : HTML, CSS, JavaScript, React JS
- Database Technologies : SQL, MySQL
- Design Tool : Figma, Framer, WordPress, Canva 
- Concepts & Techniques : Web Development Fundamentals (HTML,CSS,JS), Responsive & User-Friendly Application Design, Version Control (Git),  Problem Solving & Logical Thinking.
+<h2>🧠 Skills & Technologies</h2>
+<ul>
+  <li><strong>Programming Languages:</strong> Java, Python</li>
+  <li><strong>Web Development:</strong> HTML, CSS, JavaScript, React JS</li>
+  <li><strong>Database Technologies:</strong> SQL, MySQL</li>
+  <li><strong>Design Tools:</strong> Figma, Framer, WordPress, Canva</li>
+  <li><strong>Concepts & Techniques:</strong> Web Development Fundamentals (HTML, CSS, JS), Responsive & User-Friendly Application Design, Version Control (Git), Problem Solving & Logical Thinking</li>
+</ul>
+
  
 ## Top Projects
 
