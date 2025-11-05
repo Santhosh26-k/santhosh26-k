@@ -6,8 +6,6 @@ I'm **Santhoshkumar K**, a passionate developer  🚀 I love crafting innovative
 
 I'm a software developer with a keen interest in building impactful projects. I enjoy tackling challenges and learning new technologies. Check out my [LinkedIn](https://www.linkedin.com/in/santhosh26k) to know more about my professional journey.
 
-## Skills & Technologies
-
 <h2>🧠 Skills & Technologies</h2>
 <ul>
   <li><strong>Programming Languages:</strong> Java, Python</li>
